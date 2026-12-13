@@ -389,7 +389,7 @@ host/killerx.sh
 - PairIP VM-based integrity and native hardcoded hash checks are not yet
   addressed. See [STUDY.md](STUDY.md).
 
----
+----
 
 ## Credits
 
