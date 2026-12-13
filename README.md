@@ -8,7 +8,7 @@ L-JINBIN (MT Manager). Built for security research and defensive study.
 > forge anything verified by the platform or a remote server (Play Integrity,
 > server-side attestation).
 
----
+----
 
 ## Overview
 
